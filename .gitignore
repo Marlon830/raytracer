@@ -1,0 +1,11 @@
+raytracer
+*.gcno
+*.gcda
+*.o
+unit_tests
+.vscode/
+temp.ppm
+*.so
+scene.cfg
+log
+sphere.obj
